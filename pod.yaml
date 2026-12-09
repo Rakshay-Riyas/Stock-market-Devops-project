@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: stock-pod
+spec:
+  containers:
+    - name: stock-container
+      image: stock-app:v1
+      imagePullPolicy: Never
+      ports:
+        - containerPort: 5000
